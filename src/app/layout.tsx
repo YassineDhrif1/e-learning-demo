@@ -4,6 +4,7 @@ import './globals.css';
 import { LanguageProvider } from '@/context/LanguageContext';
 import type { Locale } from '@/i18n/translations';
 import NavigationLoaderWrapper from '@/components/NavigationLoaderWrapper';
+import { Analytics } from '@vercel/analytics/next';
 
 export const metadata: Metadata = {
   title: 'E-Learning Admin Portal',
@@ -29,6 +30,7 @@ export default async function RootLayout({ children }: { children: React.ReactNo
           <NavigationLoaderWrapper />
           {children}
         </LanguageProvider>
+        <Analytics />
       </body>
     </html>
   );
