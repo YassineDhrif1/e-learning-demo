@@ -500,6 +500,24 @@ export default function DashboardPage() {
           {/* CONTENT */}
           <Box sx={{ flex: 1, overflow: 'auto', p: { xs: 2, sm: 3, md: 4 }, width: '100%', minWidth: 0 }}>
 
+            {/* Demo / Mock Data Warning Alert */}
+            <Alert
+              severity="info"
+              icon="📌"
+              sx={{
+                mb: 3,
+                borderRadius: 2.5,
+                bgcolor: '#eff6ff',
+                color: '#1e40af',
+                border: '1px solid #bfdbfe',
+                fontWeight: 600,
+                fontSize: { xs: '0.825rem', sm: '0.9rem' },
+                '& .MuiAlert-icon': { fontSize: 22 }
+              }}
+            >
+              {t('demoDashboardNotice')}
+            </Alert>
+
             {/* Filter tabs */}
             <Tabs
               value={activeTab}

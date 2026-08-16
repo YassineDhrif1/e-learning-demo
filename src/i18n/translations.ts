@@ -299,6 +299,20 @@ export const translations: Record<Locale, Record<string, string>> = {
     markAllAsRead: 'تحديد الكل كمقروء',
     notificationSeen: 'تمت المشاهدة',
     noCommentsYet: 'لا توجد تعليقات بعد. كن أول من يعلق!',
+
+    // Demo & Mock Data Info (Wahmiya)
+    demoAccountTitle: 'بيانات حساب العرض التجريبي (Demo)',
+    demoAccountSubtitle: 'يرجى استخدام هذا الحساب التجريبي لتسجيل الدخول واكتشاف المنصة:',
+    demoAdminTitle: 'حساب المسؤول التجريبي',
+    demoStudentTitle: 'حساب الطالب التجريبي',
+    demoAutoFillBtn: 'تعبئة بيانات الحساب التجريبي تلقائياً',
+    demoEmailLabel: 'البريد التجريبي:',
+    demoPasswordLabel: 'كلمة المرور التجريبية:',
+    demoBannerText: '⚠️ تنبيه مهم: هذه نسخة تجريبية للاختبار فقط! جميع البيانات المعروضة (أساتذة، طلاب، فصول، مواد، فيديوهات، رموز وصول، إحصائيات) هي بيانات وهمية وافتراضية وليست حقيقية.',
+    fictitiousDataBadge: 'بيانات وهمية وافتراضية للاختبار',
+    fictitiousDataNotice: 'تنبيه: جميع البيانات التي تراها على المنصة هي بيانات وهمية (Wahmiya) مخصصة فقط لأغراض العرض والتجربة.',
+    demoDashboardNotice: '📌 أنت حالياً في البيئة التجريبية: جميع الفصول والأساتذة ورموز الوصول هي بيانات وهمية لاختبار المنصة.',
+    studentDemoNotice: '📌 منطقة تجريبية: الفيديوهات والدروس والمواد المعروضة هنا هي بيانات وهمية للاختبار.',
   },
 
   en: {
@@ -591,6 +605,20 @@ export const translations: Record<Locale, Record<string, string>> = {
     markAllAsRead: 'Mark all as read',
     notificationSeen: 'Seen',
     noCommentsYet: 'No comments yet. Be the first to comment!',
+
+    // Demo & Mock Data Info (Wahmiya)
+    demoAccountTitle: 'Demo Account Credentials',
+    demoAccountSubtitle: 'Please use this demo account to sign in and explore the platform:',
+    demoAdminTitle: 'Admin Demo Account',
+    demoStudentTitle: 'Student Demo Account',
+    demoAutoFillBtn: 'Auto-fill Demo Credentials',
+    demoEmailLabel: 'Demo Email:',
+    demoPasswordLabel: 'Demo Password:',
+    demoBannerText: '⚠️ Important Notice: This is a demo preview! All data displayed (teachers, students, grades, subjects, videos, access codes, stats) is fictitious / mock data (wahmiya) for testing purposes only.',
+    fictitiousDataBadge: 'Fictitious Mock Data for Testing',
+    fictitiousDataNotice: 'Notice: All data you see on this platform is fictitious mock data (wahmiya) created solely for preview and testing.',
+    demoDashboardNotice: '📌 Demo Environment: You are currently viewing mock/fictitious data (بيانات وهمية) for testing the platform.',
+    studentDemoNotice: '📌 Demo Mode: Courses, videos, and subscriptions shown here are mock sample data (بيانات وهمية) for testing.',
   },
 
   fr: {
@@ -883,5 +911,19 @@ export const translations: Record<Locale, Record<string, string>> = {
     markAllAsRead: 'Tout marquer comme lu',
     notificationSeen: 'Vu',
     noCommentsYet: 'Aucun commentaire pour le moment. Soyez le premier à commenter !',
+
+    // Demo & Mock Data Info (Wahmiya)
+    demoAccountTitle: 'Identifiants du compte de démonstration',
+    demoAccountSubtitle: 'Veuillez utiliser ce compte démo pour vous connecter et explorer la plateforme :',
+    demoAdminTitle: 'Compte Démo Administrateur',
+    demoStudentTitle: 'Compte Démo Étudiant',
+    demoAutoFillBtn: 'Remplir automatiquement le compte démo',
+    demoEmailLabel: 'E-mail Démo :',
+    demoPasswordLabel: 'Mot de passe Démo :',
+    demoBannerText: '⚠️ Remarque Importante : Ceci est une version de démonstration ! Toutes les données affichées (enseignants, étudiants, classes, matières, vidéos, codes d\'accès, statistiques) sont des données fictives uniquement pour les tests.',
+    fictitiousDataBadge: 'Données Fictives de Test',
+    fictitiousDataNotice: 'Remarque : Toutes les données affichées sur la plateforme sont des données fictives (wahmiya) destinées uniquement aux tests.',
+    demoDashboardNotice: '📌 Environnement de Démo : Vous consultez actuellement des données fictives (بيانات وهمية) pour tester la plateforme.',
+    studentDemoNotice: '📌 Mode Démo : Les cours, vidéos et abonnements affichés ici sont des données fictives de test (بيانات وهمية).',
   },
 };

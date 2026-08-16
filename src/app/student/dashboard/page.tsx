@@ -211,6 +211,15 @@ export default function StudentDashboardPage() {
       {/* Main Content */}
       <div className="student-dashboard-main" style={{ padding: '0 1.5rem 2rem', display: 'flex', flexDirection: 'column', gap: '1.5rem', maxWidth: '1000px', margin: '0 auto' }}>
         
+        {/* Wahmiya Warning Box */}
+        <div className="demo-warning-box" style={{ margin: 0 }}>
+          <span className="demo-warning-icon">⚠️</span>
+          <div>
+            <strong>{t('fictitiousDataBadge')}</strong>
+            <p style={{ marginTop: '0.2rem', margin: 0 }}>{t('studentDemoNotice')}</p>
+          </div>
+        </div>
+
         <div className="student-dashboard-hero-grid" style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(300px, 1fr))', gap: '1.5rem' }}>
           {/* Welcome & Redeem Section */}
           <div className="glass-card" style={{ flex: 1 }}>

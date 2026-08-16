@@ -516,6 +516,15 @@ export default function WatchVideoPage({ params }: { params: Promise<{ videoId: 
           </button>
         </div>
 
+        {/* Wahmiya Warning Box */}
+        <div className="demo-warning-box" style={{ marginBottom: '1.25rem' }}>
+          <span className="demo-warning-icon">⚠️</span>
+          <div>
+            <strong>{t('fictitiousDataBadge')}</strong>
+            <p style={{ marginTop: '0.2rem', margin: 0 }}>{t('studentDemoNotice')}</p>
+          </div>
+        </div>
+
         {error ? (
           <div className="glass-card" style={{ textAlign: 'center', color: '#ff6b6b', padding: '2rem 1.5rem', maxWidth: '800px', margin: '0 auto' }}>
             <p>{error}</p>

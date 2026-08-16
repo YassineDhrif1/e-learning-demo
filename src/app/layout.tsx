@@ -4,10 +4,11 @@ import './globals.css';
 import { LanguageProvider } from '@/context/LanguageContext';
 import type { Locale } from '@/i18n/translations';
 import NavigationLoaderWrapper from '@/components/NavigationLoaderWrapper';
+import DemoNoticeBanner from '@/components/DemoNoticeBanner';
 
 export const metadata: Metadata = {
-  title: 'E-Learning Admin Portal',
-  description: 'Secure admin portal for E-Learning platform',
+  title: 'E-Learning Portal (Demo)',
+  description: 'E-Learning Demonstration Platform with Fictitious Data',
 };
 
 const VALID_LOCALES: Locale[] = ['ar', 'en', 'fr'];
@@ -26,6 +27,7 @@ export default async function RootLayout({ children }: { children: React.ReactNo
     <html lang={initialLocale} dir={isRtl ? 'rtl' : 'ltr'}>
       <body>
         <LanguageProvider initialLocale={initialLocale}>
+          <DemoNoticeBanner />
           <NavigationLoaderWrapper />
           {children}
         </LanguageProvider>
